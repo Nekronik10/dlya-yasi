@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Наше сузір’я</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<section id="intro">
+  <h1>Ясечка</h1>
+  <button class="btn" id="start">Увійти в моє небо</button>
+</section>
+<main id="sky" hidden>
+  <h2 id="hint"></h2>
+  <div id="map"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path id="lines" pathLength="1"/></svg></div>
+  <button class="btn" id="music">Вимкнути музику</button>
+  <button id="card" hidden><b>★ Одна з моїх улюблених зірок</b><span>«Якби мені довелося обирати місце в усьому Всесвіті, я все одно обрав би місце поруч із тобою».</span></button>
+</main>
+<div id="scene" role="dialog" aria-modal="true" aria-labelledby="title" hidden>
+  <canvas class="orb"></canvas>
+  <h2 id="title"></h2>
+  <img id="photo" alt="Наше фото" hidden>
+  <p id="text"></p>
+  <button class="btn" id="close">Повернутися до зірок</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
